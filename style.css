@@ -1,0 +1,558 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************** fonts ***************/
+
+/************** farver **************/
+
+.color1 {
+  color: #a6968d;
+}
+
+.color2 {
+  color: #000000;
+}
+.color3 {
+  color: #bf928e;
+}
+.color4 {
+  color: #d9c1bf;
+}
+.color5 {
+  color: #f2f2f2;
+}
+
+.backgroundcolor {
+  background-color: #d9c1bf;
+}
+
+.footer {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 3rem;
+  margin-left: 1rem;
+}
+
+/*************** index.html ***************/
+
+h1 {
+  text-align: start;
+  font-size: 3.5rem;
+  font-family: "Playfair Display", serif;
+  margin-top: 3rem;
+  text-shadow: 3px 5px 5px#A6968D;
+  margin-left: 1rem;
+}
+.text1forside {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 1rem;
+}
+
+.linkforside {
+  font-family: "Tinos", serif;
+  font-size: 1.4rem;
+  color: #000000;
+  padding-inline: 1rem;
+}
+
+.buttonforside {
+  background-color: #bf928e;
+  margin-top: 1.5rem;
+  margin-left: 1rem;
+  width: 200px;
+  height: 40px;
+}
+
+.forsidebild1 {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.forsideh2 {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.pforside {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 1rem;
+}
+
+.forsidepunkt1 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1.5rem;
+}
+
+.procent1 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.forsidepunkt2 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1.5rem;
+}
+
+.procent2 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.forsidepunkt3 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1.5rem;
+}
+
+.procent3 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.forsidepunkt4 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1.5rem;
+}
+
+.procent4 {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.forsidepunkt {
+  margin-left: 1.5rem;
+  margin-block: 1rem;
+  width: 200px;
+  height: 250px;
+  background-color: #a6968d;
+}
+.forsidebild2 {
+  padding-inline: 1rem;
+  margin-left: 1rem;
+  margin-block: 1rem;
+}
+
+/************ min computer **************/
+
+.h1mincomputer {
+  font-family: "Playfair Display", serif;
+  margin-top: 3rem;
+  text-shadow: 3px 5px 5px#A6968D;
+  margin-left: 1rem;
+}
+
+.computerdummy {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h21computer {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p1computere {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 1rem;
+}
+
+.h22computer {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p2computer {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 1rem;
+}
+
+.punkt1computer {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 2rem;
+}
+
+.punkt2computer {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 2rem;
+}
+
+.punkt3computer {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 2rem;
+}
+.punkt4computer {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 0.5rem;
+  margin-left: 2rem;
+}
+/************ operativsystem *************/
+
+.h1operativ {
+  font-family: "Playfair Display", serif;
+  margin-top: 3rem;
+  text-shadow: 3px 5px 5px#A6968D;
+  margin-left: 1rem;
+}
+
+.imgoperativ {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h21operativ {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p1operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-left: 1rem;
+}
+
+.button1operativ {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-block: 1rem;
+  width: 700px;
+  height: 150px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #a6968d;
+}
+
+.p2operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.button2operativ {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-block: 1rem;
+  width: 700px;
+  height: 150px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #a6968d;
+}
+
+.p3operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+}
+
+.button3operativ {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-block: 1rem;
+  width: 700px;
+  height: 150px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #a6968d;
+}
+
+.imgoperativ2 {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h22operativ {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p4operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.button4operativ {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-block: 1rem;
+  width: 700px;
+  height: 150px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #bf928e;
+}
+
+.p5operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.button5operativ {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-block: 1rem;
+  width: 700px;
+  height: 150px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #bf928e;
+}
+
+.p6operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1.5rem;
+}
+
+.button6operativ {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-block: 1rem;
+  width: 700px;
+  height: 150px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #bf928e;
+}
+
+.imgoperativ3 {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h23operativ {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p7operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.p8operativ {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+/************ kompontenter **************/
+.h1komponenter {
+  font-family: "Playfair Display", serif;
+  margin-top: 3rem;
+  text-shadow: 3px 5px 5px#A6968D;
+  margin-left: 1rem;
+}
+
+.img1komponenter {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h2komponenter {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p1komponenter {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.p2komponenter {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.p3komponenter {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.img2komponenter {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.img3komponenter {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h21komponenter {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p4komponenter {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.h22komponenter {
+  font-family: "Tinos", serif;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+  margin-block: 1rem;
+}
+
+.p5komponenter {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.h23komponenter {
+  font-family: "Tinos", serif;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+  margin-block: 1rem;
+}
+
+.img4komponenter {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.img5komponenter {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+
+.h24komponenter {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+}
+
+.p6komponenter {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.img6komponenter {
+  padding-inline: 1rem;
+  margin-block: 1rem;
+}
+/************ galleri ******************/
+
+.h1galleri {
+  font-family: "Playfair Display", serif;
+  margin-top: 3rem;
+  text-shadow: 3px 5px 5px#A6968D;
+  margin-left: 1rem;
+}
+
+.h2galleri {
+  font-family: "Tinos", serif;
+  font-size: 2.3rem;
+  text-shadow: #a6968d 3px 5px 5px;
+  margin-left: 1rem;
+  margin-top: 1.5rem;
+}
+
+.p1galleri {
+  font-family: "Tinos", serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin-block: 1rem;
+  margin-left: 1rem;
+}
+
+.img1galleri {
+  padding-inline: 1rem;
+  margin-block: 2rem;
+}
